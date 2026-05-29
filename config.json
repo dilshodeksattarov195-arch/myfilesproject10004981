@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databaseeonnect",
+        "uuid": 49461330,
+        "checksum": "5s902n"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
